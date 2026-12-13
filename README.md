@@ -72,3 +72,12 @@ Pruebas de dominio, casos límite e interfaz FR/EN/ES. CI prueba Python 3.11/3.1
 ## Sources / Fuentes
 
 - https://arxiv.org/abs/1808.03204
+
+
+## Mise à jour / Update / Actualización
+
+Le champ detail peut renvoyer la seule première traversée ou le résumé et éviter d’allouer les étapes non demandées.
+
+Allow summary and first-crossing output modes without building every step.
+
+Permitir modos de resumen y primer cruce sin construir todos los pasos.
